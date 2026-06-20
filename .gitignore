@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/waste_tracker.db
+data/reports/
+.DS_Store
+.idea/
